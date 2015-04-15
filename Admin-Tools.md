@@ -1,0 +1,1 @@
+With Descartes' Daemon, we make sure to also cater to admins who want control over their system. For one, you can go into TTY2 and launch JWM by running `xinit jwm`
